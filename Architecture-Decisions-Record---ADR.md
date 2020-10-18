@@ -1,101 +1,78 @@
-ADR
-USE CASE DIAGRAM
+# ADR
+# USE CASE DIAGRAM
 
-Title
+## Title
 Use-Case Diagram
-Status
+## Status
 Proposed
-Context
+## Context
 We would like to understand all of the use-cases for our application software.
  
  
-Decision
+## Decision
 The use-cases show all the cases where an end-user could interact with our application software.
-Consequences
+## Consequences
 It will become easier to understand the use cases needed to build the application.
  
 
-ACTIVITY DIAGRAM
+# ACTIVITY DIAGRAM
 
-Title
+## Title
 Activity Diagram
-Status
+## Status
 Proposed
 
-Context
+## Context
 It is needed to understand the activity flow of the application we are trying to build in our project so that we can implement it.
-Decision
+## Decision
 This activity diagram is to understand the activities of our desktop application. The Activity diagram shows the sequence and flow of activities and states to get a better understanding we made this diagram for the betterment of our application.
-Consequences
+## Consequences
 Due to this diagram, we were able to understand the flow of activity for the chatbot, and no difficulties were faced.
 
 
 
 
+# CLASS DIAGRAM
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-CLASS DIAGRAM
-
-
-Title
+## Title
 Class Diagram
-Status
+## Status
 Proposed
 
-Context
+## Context
 An understanding of classes, attributes, and operations is necessary to build the application.
-Decision
+## Decision
 This class diagram shows the classes and their attributes that we will be using for the bot. This Class diagram is to understand the classes that will be used for our desktop application.
-Consequences
+## Consequences
 This diagram will easy for us to use the classes, attributes, and operations.
 
-E-R DIAGRAM
+# E-R DIAGRAM
 
 
-Title
+## Title
 E-R Diagram
-Status
+## Status
 Proposed
-Context
+## Context
 Without an ER diagram, we can’t know what can be an entity and what can be a relationship between them.
-Decision
+## Decision
 This E-R Diagram is to understand the ER model that will be used for our desktop application i.e.  Chatbot. The decision to make this ER diagram was very correct and helpful for our project as this ER diagram helps us to find out more about the entity and relationship. This diagram shows us what is an entity and what can be the possible relations.
-Consequences
+## Consequences
 It was because of this diagram that we were able to understand what are the relationships and what are the entities.
 
-DATA FLOW DIAGRAM
+# DATA FLOW DIAGRAM
 
 
-Title
+## Title
 Data Flow Diagram
-Status
+## Status
 Proposed
 
-Context
+## Context
 We wanted to understand the graphically represent the flow of data in our desktop application without this data flow we can’t understand where the data is being held.
-Decision
+## Decision
 This data flow diagram will help us to understand the graphical flow of data that will be used and what data will be stored when a user uses this application.
-Consequences
+## Consequences
 With the help of this diagram, It will become easy for us to implement it to our bot.
 
