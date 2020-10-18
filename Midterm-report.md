@@ -34,7 +34,9 @@ You can inform your name and then it will recall the name.
 
 You can ask the bot to make a phone call.
 4.Can play music and perform other similar tasks
+
 5.Have games to play
+
 6. Can search for things on the internet, i.e. can work online. This bot can search and show you the results on the web.
 
 These are the features we want to use in our project:-
