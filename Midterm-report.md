@@ -20,11 +20,7 @@ Users will be able to ask any queries in natural language that they are comforta
 ### 3.1 Yes the idea of the project have been performed before
 This project idea was implemented many times before because it is a widely used idea, this idea is being used in most popular google assistant, Amazon Alexa, Apple Siri, we are just trying to implement it on a smaller scale.
 
-
-
-
-                                             
-                                    # Literature Review
+# Literature Review
 We have installed and analyzed the software for the project, the list of its features is as follows: -
 
 1.Can have simple conversations in your language
