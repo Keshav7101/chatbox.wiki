@@ -17,6 +17,7 @@ It will become easier to understand the use cases needed to build the applicatio
  
 
 # ACTIVITY DIAGRAM
+![Activity diagram](https://user-images.githubusercontent.com/49478839/101618495-103dd780-3a38-11eb-8c75-cfda82531f1d.jpg)
 
 ## Title
 Activity Diagram
