@@ -1,5 +1,6 @@
 # ADR
 # USE CASE DIAGRAM
+![use case diagram](https://user-images.githubusercontent.com/49478839/101618340-e08ecf80-3a37-11eb-96ab-8ac96b3601e8.jpg)
 
 ## Title
 Use-Case Diagram
