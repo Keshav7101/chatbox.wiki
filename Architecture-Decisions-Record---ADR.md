@@ -35,6 +35,7 @@ Due to this diagram, we were able to understand the flow of activity for the cha
 
 
 # CLASS DIAGRAM
+![Class diagram](https://user-images.githubusercontent.com/49478839/101618629-40857600-3a38-11eb-9f2c-f9f455110e97.jpg)
 
 
 ## Title
@@ -50,7 +51,7 @@ This class diagram shows the classes and their attributes that we will be using 
 This diagram will easy for us to use the classes, attributes, and operations.
 
 # E-R DIAGRAM
-
+![ER diagram 2](https://user-images.githubusercontent.com/49478839/101618668-4c713800-3a38-11eb-8d78-df7b883152e2.jpg)
 
 ## Title
 E-R Diagram
@@ -64,7 +65,7 @@ This E-R Diagram is to understand the ER model that will be used for our desktop
 It was because of this diagram that we were able to understand what are the relationships and what are the entities.
 
 # DATA FLOW DIAGRAM
-
+![Data flow diagram](https://user-images.githubusercontent.com/49478839/101618651-4713ed80-3a38-11eb-98ff-156894bb55f4.jpg)
 
 ## Title
 Data Flow Diagram
