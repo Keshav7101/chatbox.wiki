@@ -8,8 +8,7 @@ Use-Case Diagram
 Proposed
 ## Context
 We would like to understand all of the use-cases for our application software.
- 
- 
+
 ## Decision
 The use-cases show all the cases where an end-user could interact with our application software.
 ## Consequences
@@ -33,7 +32,6 @@ Due to this diagram, we were able to understand the flow of activity for the cha
 
 
 
-
 # CLASS DIAGRAM
 ![Class diagram](https://user-images.githubusercontent.com/49478839/101618629-40857600-3a38-11eb-9f2c-f9f455110e97.jpg)
 
@@ -50,6 +48,8 @@ This class diagram shows the classes and their attributes that we will be using 
 ## Consequences
 This diagram will easy for us to use the classes, attributes, and operations.
 
+
+
 # E-R DIAGRAM
 ![ER diagram 2](https://user-images.githubusercontent.com/49478839/101618668-4c713800-3a38-11eb-8d78-df7b883152e2.jpg)
 
@@ -63,6 +63,8 @@ Without an ER diagram, we can’t know what can be an entity and what can be a r
 This E-R Diagram is to understand the ER model that will be used for our desktop application i.e.  Chatbot. The decision to make this ER diagram was very correct and helpful for our project as this ER diagram helps us to find out more about the entity and relationship. This diagram shows us what is an entity and what can be the possible relations.
 ## Consequences
 It was because of this diagram that we were able to understand what are the relationships and what are the entities.
+
+
 
 # DATA FLOW DIAGRAM
 ![Data flow diagram](https://user-images.githubusercontent.com/49478839/101618651-4713ed80-3a38-11eb-98ff-156894bb55f4.jpg)
