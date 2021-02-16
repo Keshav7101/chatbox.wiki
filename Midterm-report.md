@@ -63,4 +63,4 @@ Software Requirements: IntelliJ Idea, JDK
 Hardware Requirements: PC running on Windows
 
 ## Requirements to run the software:
-PC running on windows and a good internet connection to download the software.
+PC running on windows and a good internet connection to download the Application.
