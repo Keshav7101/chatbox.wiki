@@ -1,4 +1,4 @@
-# Midterm report
+# Final report
 # Problem Statement
 ## What do we want to create?
 ### 1.1 A desktop Application
