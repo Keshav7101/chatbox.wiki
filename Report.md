@@ -59,8 +59,9 @@ The use of natural language used to interact with the chatbot promotes human-com
 Appropriate handling of unexpected input and correctly inform the user if it cannot assist.
 
 ## 3.Software and Hardware Requirements
-Software Requirements: IntelliJ Idea, JDK
-Hardware Requirements: PC running on Windows
+1. Software Requirements: IntelliJ Idea, JDK
+
+2. Hardware Requirements: PC running on Windows
 
 ## Requirements to run the software:
 PC running on windows and a good internet connection to download the Application.
