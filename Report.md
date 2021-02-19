@@ -5,19 +5,18 @@ Chatbot is widely popular nowadays and catching speed as an application of compu
 # INTRODUCTION
 In today’s world computers play an important role in our society?  Computers give us information;  they entertain us and help us in lots of manners.  A  chatbot is a program designed to counterfeit smart communication on a text or spoken ground.  But this paper is based on the text-only chatbot. Chatbot recognizes the user input as well as by using pattern matching, access information to provide a predefined acknowledgment.  For example,  if the  user is  providing the bot  a  sentence like  “What  is  your  name?”  The chatbot is most likely to reply to something like “My name is Chatbot.” or the chatbot replies as “You can call me Chatbot.” based on the sentence given by the user. When the input is bringing into being in the database,  a  response from a predefined pattern is given to the user. A Chatbot is implemented using pattern comparing,  in which the order of the sentence is recognized and a saved response pattern is acclimatized to the exclusive variables of the sentence. They cannot register and respond to complex questions and are unable to perform compound activities [1]. Chatbot is relatively a new technology.  The application of a  Chatbot can be seen in various fields in the future. This paper covers the techniques used to design and implement a  Chatbot.
 
-Fundamental Design Techniques and Approaches
-Creating the dialog box
+# Fundamental Design Techniques and Approaches
+## Creating the dialog box
 All the packages required for creating the dialog box are imported. The size of the dialog box and text area inside the dialog box is given.  A vertical scrollbar is used so that the screen is scrolled as the conversation goes on.  A horizontal scrollbar is never used because the size of the dialog box is fixed.
-Creating a database
+## Creating a database
 Two-dimensional string arrays are applied to build a database. Rows in the array are used for request and response. All the even rows contain the request or questions and all the odd rows contain the response or answers. Columns in the array are applied to save different types of
 questions that could be asked by the user and responses that a Chatbot can answer.  There is one row in the array which contains default responses that are used when the matching question is not found in the array.
 Modules Description
 The description of the modules used in the implementation is given below: 
-Chatbot() 
+### Chatbot() 
 In this function, all the variables used for creating the dialog box are added. Default close operation is set to EXIT_ON_CLOSE  so that the dialog box closes on exit. The required background color is set using the inbuilt set Background () function.
 
- 
-Random() 
+### Random() 
 The input from the user is taken using the get Text () function. All the punctuation marks in the user's input are removed using the trim () function. The uppercase letters are converted to lowercase. A variable called response is used to hold a byte value and it is set to 0. While the response is 0, the match for the input is found in the database and it is returned as a response which is displayed in the text area. If the response is 1, then the match for the input is not found in the database. In this case, a default response is returned.  Random ()  function is used to choose the response saved in the database.
 
 
