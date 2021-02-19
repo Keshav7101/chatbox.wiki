@@ -1,4 +1,11 @@
 # Final report
+# Abstract
+Chatbot is widely popular nowadays and catching speed as an application of computer communication. Some programs respond intelligently like humans. This type of program is called a Chatbot.  This paper addresses the design and implementation of a Chatbot system. We will also study another application where Chatbots could be useful and techniques used while designing a Chatbot.
+
+# INTRODUCTION
+In today’s world computers play an important role in our society?  Computers give us information;  they entertain us and help us in lots of manners.  A  chatbot is a program designed to counterfeit smart communication on a text or spoken ground.  But this paper is based on the text-only chatbot. Chatbot recognizes the user input as well as by using pattern matching, access information to provide a predefined acknowledgment.  For example,  if the  user is  providing the bot  a  sentence like  “What  is  your  name?”  The chatbot is most likely to reply to something like “My name is Chatbot.” or the chatbot replies as “You can call me Chatbot.” based on the sentence given by the user. When the input is bringing into being in the database,  a  response from a predefined pattern is given to the user. A Chatbot is implemented using pattern comparing,  in which the order of the sentence is recognized and a saved response pattern is acclimatized to the exclusive variables of the sentence. They cannot register and respond to complex questions and are unable to perform compound activities [1]. Chatbot is relatively a new technology.  The application of a  Chatbot can be seen in various fields in the future. This paper covers the techniques used to design and implement a  Chatbot.
+
+
 # Problem Statement
 ## What do we want to create?
 ### 1.1 A desktop Application
@@ -18,7 +25,7 @@ Users will be able to ask any queries in natural language that they are comforta
 
 ## Has the idea/project been implemented by someone else in the past?
 ### 3.1 Yes the idea of the project have been performed before
-This project idea was implemented many times before because it is a widely used idea, this idea is being used in most popular google assistant, Amazon Alexa, Apple Siri, we are just trying to implement it on a smaller scale.
+This project idea was implemented many times before because it is a widely used idea, this idea is being used in the most popular google assistant, Amazon Alexa, Apple Siri, we are just trying to implement it on a smaller scale.
 
 # Literature Review
 We have installed and analyzed the software for the project, the list of its features is as follows: -
