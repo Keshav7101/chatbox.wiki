@@ -11,7 +11,7 @@ All the packages required for creating the dialog box are imported. The size of 
 ## Creating a database
 Two-dimensional string arrays are applied to build a database. Rows in the array are used for request and response. All the even rows contain the request or questions and all the odd rows contain the response or answers. Columns in the array are applied to save different types of
 questions that could be asked by the user and responses that a Chatbot can answer.  There is one row in the array which contains default responses that are used when the matching question is not found in the array.
-Modules Description
+## Modules Description
 The description of the modules used in the implementation is given below: 
 ### Chatbot() 
 In this function, all the variables used for creating the dialog box are added. Default close operation is set to EXIT_ON_CLOSE  so that the dialog box closes on exit. The required background color is set using the inbuilt set Background () function.
